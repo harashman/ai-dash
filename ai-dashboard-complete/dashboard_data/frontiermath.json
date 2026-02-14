@@ -1,0 +1,33 @@
+{
+  "metric_id": "frontiermath",
+  "config": {
+    "name": "FrontierMath Score",
+    "category": "capability",
+    "unit": "percentage",
+    "source": "epoch.ai",
+    "update_frequency": "quarterly",
+    "threshold_warning": 30,
+    "threshold_critical": 50,
+    "description": "Novel mathematics problems"
+  },
+  "datapoints": [
+    {
+      "date": "2024-09-01",
+      "value": 2.0,
+      "notes": "GPT-4 baseline",
+      "recorded_at": "2026-02-14T10:07:38.484942"
+    },
+    {
+      "date": "2024-12-20",
+      "value": 15.0,
+      "notes": "o1 model",
+      "recorded_at": "2026-02-14T10:07:38.485346"
+    },
+    {
+      "date": "2025-01-15",
+      "value": 17.0,
+      "notes": "Estimated current",
+      "recorded_at": "2026-02-14T10:07:38.485697"
+    }
+  ]
+}

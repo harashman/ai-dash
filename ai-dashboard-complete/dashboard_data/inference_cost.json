@@ -1,0 +1,40 @@
+{
+  "metric_id": "inference_cost",
+  "config": {
+    "name": "Inference Cost per 1M tokens",
+    "category": "capability",
+    "unit": "USD",
+    "source": "company_pricing",
+    "update_frequency": "monthly",
+    "threshold_warning": null,
+    "threshold_critical": null,
+    "description": "Cost efficiency trend",
+    "direction": "lower_better"
+  },
+  "datapoints": [
+    {
+      "date": "2024-03-04",
+      "value": 15.0,
+      "notes": "Claude 3 Opus",
+      "recorded_at": "2026-02-14T10:07:38.486073"
+    },
+    {
+      "date": "2024-06-20",
+      "value": 3.0,
+      "notes": "Claude 3.5 Sonnet",
+      "recorded_at": "2026-02-14T10:07:38.486569"
+    },
+    {
+      "date": "2024-10-22",
+      "value": 3.0,
+      "notes": "Claude 3.5 Sonnet",
+      "recorded_at": "2026-02-14T10:07:38.487039"
+    },
+    {
+      "date": "2025-01-15",
+      "value": 3.0,
+      "notes": "Current Sonnet",
+      "recorded_at": "2026-02-14T10:07:38.487519"
+    }
+  ]
+}

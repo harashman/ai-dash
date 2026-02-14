@@ -1,0 +1,317 @@
+{
+  "generated_at": "2026-02-14T10:07:38.509007",
+  "categories": {
+    "capability": [
+      {
+        "id": "swe_bench",
+        "name": "SWE-bench Verified Score",
+        "status": {
+          "status": "normal",
+          "date": "2025-01-15",
+          "value": 72.5,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 4.25,
+          "percent_change": 13.28125,
+          "periods": 3,
+          "latest_value": 72.5,
+          "previous_value": 64.0
+        },
+        "description": "Ability to solve real GitHub issues"
+      },
+      {
+        "id": "gpqa_diamond",
+        "name": "GPQA Diamond (PhD-level)",
+        "status": {
+          "status": "normal",
+          "date": "2025-01-15",
+          "value": 68.0,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 4.300000000000001,
+          "percent_change": 14.478114478114481,
+          "periods": 3,
+          "latest_value": 68.0,
+          "previous_value": 59.4
+        },
+        "description": "Graduate-level science reasoning"
+      },
+      {
+        "id": "frontiermath",
+        "name": "FrontierMath Score",
+        "status": {
+          "status": "normal",
+          "date": "2025-01-15",
+          "value": 17.0,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 7.5,
+          "percent_change": 750.0,
+          "periods": 3,
+          "latest_value": 17.0,
+          "previous_value": 2.0
+        },
+        "description": "Novel mathematics problems"
+      },
+      {
+        "id": "inference_cost",
+        "name": "Inference Cost per 1M tokens",
+        "status": {
+          "status": "normal",
+          "date": "2025-01-15",
+          "value": 3.0,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "flat",
+          "slope": 0.0,
+          "percent_change": 0.0,
+          "periods": 3,
+          "latest_value": 3.0,
+          "previous_value": 3.0
+        },
+        "description": "Cost efficiency trend"
+      },
+      {
+        "id": "training_compute",
+        "name": "Training Compute (FLOPs)",
+        "status": {
+          "status": "normal",
+          "date": "2025-01-15",
+          "value": 25.0,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 0.25,
+          "percent_change": 2.0408163265306123,
+          "periods": 3,
+          "latest_value": 25.0,
+          "previous_value": 24.5
+        },
+        "description": "Compute used to train frontier models"
+      }
+    ],
+    "labor": [
+      {
+        "id": "software_dev_employment",
+        "name": "Software Developer Employment",
+        "status": {
+          "status": "critical_good",
+          "date": "2025-01-01",
+          "value": 1620,
+          "threshold_crossed": "critical"
+        },
+        "trend": {
+          "trend": "flat",
+          "slope": 0.0,
+          "percent_change": 0.0,
+          "periods": 3,
+          "latest_value": 1620,
+          "previous_value": 1620
+        },
+        "description": "Number of employed software developers"
+      },
+      {
+        "id": "prime_age_lfpr",
+        "name": "Labor Force Participation (25-54)",
+        "status": {
+          "status": "critical_good",
+          "date": "2025-01-01",
+          "value": 83.5,
+          "threshold_crossed": "critical"
+        },
+        "trend": {
+          "trend": "decreasing",
+          "slope": -0.04999999999999716,
+          "percent_change": -0.11961722488037599,
+          "periods": 3,
+          "latest_value": 83.5,
+          "previous_value": 83.6
+        },
+        "description": "Prime-age labor force participation"
+      },
+      {
+        "id": "tech_avg_hours",
+        "name": "Tech Sector Avg Weekly Hours",
+        "status": {
+          "status": "critical_good",
+          "date": "2025-01-01",
+          "value": 40.0,
+          "threshold_crossed": "critical"
+        },
+        "trend": {
+          "trend": "decreasing",
+          "slope": -0.10000000000000142,
+          "percent_change": -0.4975124378109523,
+          "periods": 3,
+          "latest_value": 40.0,
+          "previous_value": 40.2
+        },
+        "description": "Average hours worked in tech"
+      }
+    ],
+    "robotics": [
+      {
+        "id": "waymo_disengagements",
+        "name": "Waymo Miles per Disengagement",
+        "status": {
+          "status": "warning_good",
+          "date": "2024-12-31",
+          "value": 800000,
+          "threshold_crossed": "warning"
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 250000.0,
+          "percent_change": 166.66666666666669,
+          "periods": 3,
+          "latest_value": 800000,
+          "previous_value": 300000
+        },
+        "description": "Autonomous vehicle reliability"
+      },
+      {
+        "id": "industrial_robot_installs",
+        "name": "Industrial Robot Installations",
+        "status": {
+          "status": "normal",
+          "date": "2024-12-31",
+          "value": 590,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 36.5,
+          "percent_change": 14.119922630560927,
+          "periods": 3,
+          "latest_value": 590,
+          "previous_value": 517
+        },
+        "description": "Annual robot deployments globally"
+      }
+    ],
+    "geopolitical": [
+      {
+        "id": "chip_exports_china",
+        "name": "Semiconductor Equipment Exports to China",
+        "status": {
+          "status": "warning_bad",
+          "date": "2025-01-01",
+          "value": 2.0,
+          "threshold_crossed": "warning"
+        },
+        "trend": {
+          "trend": "decreasing",
+          "slope": -0.25,
+          "percent_change": -20.0,
+          "periods": 3,
+          "latest_value": 2.0,
+          "previous_value": 2.5
+        },
+        "description": "Chipmaking equipment exports"
+      },
+      {
+        "id": "taiwan_incidents",
+        "name": "Taiwan Strait Incidents (90-day MA)",
+        "status": {
+          "status": "normal",
+          "date": "2025-01-01",
+          "value": 45,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 1.5,
+          "percent_change": 7.142857142857142,
+          "periods": 3,
+          "latest_value": 45,
+          "previous_value": 42
+        },
+        "description": "Chinese military activity near Taiwan"
+      }
+    ],
+    "capital": [
+      {
+        "id": "ai_marketcap_gdp_ratio",
+        "name": "AI Companies Market Cap / US GDP",
+        "status": {
+          "status": "normal",
+          "date": "2025-01-01",
+          "value": 31.0,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 1.0,
+          "percent_change": 6.896551724137931,
+          "periods": 3,
+          "latest_value": 31.0,
+          "previous_value": 29.0
+        },
+        "description": "AI company valuations vs economy"
+      },
+      {
+        "id": "gini_coefficient",
+        "name": "US Gini Coefficient",
+        "status": {
+          "status": "normal",
+          "date": "2024-12-31",
+          "value": 0.494,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 0.0030000000000000027,
+          "percent_change": 1.2295081967213126,
+          "periods": 3,
+          "latest_value": 0.494,
+          "previous_value": 0.488
+        },
+        "description": "Income inequality measure"
+      }
+    ],
+    "resources": [
+      {
+        "id": "datacenter_electricity_price",
+        "name": "Data Center Electricity Price",
+        "status": {
+          "status": "normal",
+          "date": "2025-01-01",
+          "value": 5.5,
+          "threshold_crossed": null
+        },
+        "trend": {
+          "trend": "increasing",
+          "slope": 0.1499999999999999,
+          "percent_change": 5.769230769230766,
+          "periods": 3,
+          "latest_value": 5.5,
+          "previous_value": 5.2
+        },
+        "description": "Industrial electricity rates"
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "severity": "warning",
+      "metric": "Semiconductor Equipment Exports to China",
+      "value": 2.0,
+      "threshold": "warning",
+      "category": "geopolitical"
+    }
+  ],
+  "summary": {
+    "total_metrics": 15,
+    "critical_alerts": 0,
+    "warning_alerts": 1,
+    "categories_tracked": 6
+  }
+}

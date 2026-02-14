@@ -1,0 +1,622 @@
+{
+  "last_updated": "2026-02-14T10:07:38.525742",
+  "metrics": {
+    "swe_bench": {
+      "metric_id": "swe_bench",
+      "config": {
+        "name": "SWE-bench Verified Score",
+        "category": "capability",
+        "unit": "percentage",
+        "source": "swebench.com",
+        "update_frequency": "model_release",
+        "threshold_warning": 90,
+        "threshold_critical": 95,
+        "description": "Ability to solve real GitHub issues"
+      },
+      "datapoints": [
+        {
+          "date": "2024-03-04",
+          "value": 49.0,
+          "notes": "Claude 3 Opus launch",
+          "recorded_at": "2026-02-14T10:07:38.478670"
+        },
+        {
+          "date": "2024-06-20",
+          "value": 64.0,
+          "notes": "Claude 3.5 Sonnet",
+          "recorded_at": "2026-02-14T10:07:38.480562"
+        },
+        {
+          "date": "2024-10-22",
+          "value": 49.0,
+          "notes": "Claude 3.5 Sonnet updated",
+          "recorded_at": "2026-02-14T10:07:38.481678"
+        },
+        {
+          "date": "2025-01-15",
+          "value": 72.5,
+          "notes": "Claude 3.7 Sonnet estimated",
+          "recorded_at": "2026-02-14T10:07:38.482594"
+        }
+      ]
+    },
+    "gpqa_diamond": {
+      "metric_id": "gpqa_diamond",
+      "config": {
+        "name": "GPQA Diamond (PhD-level)",
+        "category": "capability",
+        "unit": "percentage",
+        "source": "model_cards",
+        "update_frequency": "model_release",
+        "threshold_warning": 80,
+        "threshold_critical": 90,
+        "description": "Graduate-level science reasoning"
+      },
+      "datapoints": [
+        {
+          "date": "2024-03-04",
+          "value": 50.4,
+          "notes": "Claude 3 Opus",
+          "recorded_at": "2026-02-14T10:07:38.483052"
+        },
+        {
+          "date": "2024-06-20",
+          "value": 59.4,
+          "notes": "Claude 3.5 Sonnet",
+          "recorded_at": "2026-02-14T10:07:38.483619"
+        },
+        {
+          "date": "2024-10-22",
+          "value": 65.0,
+          "notes": "Claude 3.5 Sonnet updated",
+          "recorded_at": "2026-02-14T10:07:38.484056"
+        },
+        {
+          "date": "2025-01-15",
+          "value": 68.0,
+          "notes": "Estimated current",
+          "recorded_at": "2026-02-14T10:07:38.484631"
+        }
+      ]
+    },
+    "frontiermath": {
+      "metric_id": "frontiermath",
+      "config": {
+        "name": "FrontierMath Score",
+        "category": "capability",
+        "unit": "percentage",
+        "source": "epoch.ai",
+        "update_frequency": "quarterly",
+        "threshold_warning": 30,
+        "threshold_critical": 50,
+        "description": "Novel mathematics problems"
+      },
+      "datapoints": [
+        {
+          "date": "2024-09-01",
+          "value": 2.0,
+          "notes": "GPT-4 baseline",
+          "recorded_at": "2026-02-14T10:07:38.484942"
+        },
+        {
+          "date": "2024-12-20",
+          "value": 15.0,
+          "notes": "o1 model",
+          "recorded_at": "2026-02-14T10:07:38.485346"
+        },
+        {
+          "date": "2025-01-15",
+          "value": 17.0,
+          "notes": "Estimated current",
+          "recorded_at": "2026-02-14T10:07:38.485697"
+        }
+      ]
+    },
+    "inference_cost": {
+      "metric_id": "inference_cost",
+      "config": {
+        "name": "Inference Cost per 1M tokens",
+        "category": "capability",
+        "unit": "USD",
+        "source": "company_pricing",
+        "update_frequency": "monthly",
+        "threshold_warning": null,
+        "threshold_critical": null,
+        "description": "Cost efficiency trend",
+        "direction": "lower_better"
+      },
+      "datapoints": [
+        {
+          "date": "2024-03-04",
+          "value": 15.0,
+          "notes": "Claude 3 Opus",
+          "recorded_at": "2026-02-14T10:07:38.486073"
+        },
+        {
+          "date": "2024-06-20",
+          "value": 3.0,
+          "notes": "Claude 3.5 Sonnet",
+          "recorded_at": "2026-02-14T10:07:38.486569"
+        },
+        {
+          "date": "2024-10-22",
+          "value": 3.0,
+          "notes": "Claude 3.5 Sonnet",
+          "recorded_at": "2026-02-14T10:07:38.487039"
+        },
+        {
+          "date": "2025-01-15",
+          "value": 3.0,
+          "notes": "Current Sonnet",
+          "recorded_at": "2026-02-14T10:07:38.487519"
+        }
+      ]
+    },
+    "training_compute": {
+      "metric_id": "training_compute",
+      "config": {
+        "name": "Training Compute (FLOPs)",
+        "category": "capability",
+        "unit": "log10_flops",
+        "source": "epoch.ai",
+        "update_frequency": "model_release",
+        "threshold_warning": null,
+        "threshold_critical": null,
+        "description": "Compute used to train frontier models"
+      },
+      "datapoints": [
+        {
+          "date": "2023-03-14",
+          "value": 24.0,
+          "notes": "GPT-4 (estimated)",
+          "recorded_at": "2026-02-14T10:07:38.487805"
+        },
+        {
+          "date": "2024-03-04",
+          "value": 24.5,
+          "notes": "Claude 3 Opus",
+          "recorded_at": "2026-02-14T10:07:38.488349"
+        },
+        {
+          "date": "2024-06-20",
+          "value": 24.7,
+          "notes": "Claude 3.5 Sonnet (est)",
+          "recorded_at": "2026-02-14T10:07:38.488799"
+        },
+        {
+          "date": "2025-01-15",
+          "value": 25.0,
+          "notes": "Frontier models (est)",
+          "recorded_at": "2026-02-14T10:07:38.489263"
+        }
+      ]
+    },
+    "software_dev_employment": {
+      "metric_id": "software_dev_employment",
+      "config": {
+        "name": "Software Developer Employment",
+        "category": "labor",
+        "unit": "thousands",
+        "source": "BLS",
+        "series_id": "OEUS000000015125200000003",
+        "update_frequency": "monthly",
+        "baseline": 1600,
+        "threshold_warning": -10,
+        "threshold_critical": -20,
+        "description": "Number of employed software developers"
+      },
+      "datapoints": [
+        {
+          "date": "2024-01-01",
+          "value": 1610,
+          "notes": "BLS OEWS",
+          "recorded_at": "2026-02-14T10:07:38.492418"
+        },
+        {
+          "date": "2024-04-01",
+          "value": 1615,
+          "notes": "BLS OEWS",
+          "recorded_at": "2026-02-14T10:07:38.492960"
+        },
+        {
+          "date": "2024-07-01",
+          "value": 1620,
+          "notes": "BLS OEWS",
+          "recorded_at": "2026-02-14T10:07:38.493522"
+        },
+        {
+          "date": "2024-10-01",
+          "value": 1625,
+          "notes": "BLS OEWS",
+          "recorded_at": "2026-02-14T10:07:38.494024"
+        },
+        {
+          "date": "2025-01-01",
+          "value": 1620,
+          "notes": "BLS estimate",
+          "recorded_at": "2026-02-14T10:07:38.494874"
+        }
+      ]
+    },
+    "prime_age_lfpr": {
+      "metric_id": "prime_age_lfpr",
+      "config": {
+        "name": "Labor Force Participation (25-54)",
+        "category": "labor",
+        "unit": "percentage",
+        "source": "FRED",
+        "series_id": "LNS11300060",
+        "update_frequency": "monthly",
+        "baseline": 83.5,
+        "threshold_warning": 81.0,
+        "threshold_critical": 80.0,
+        "description": "Prime-age labor force participation"
+      },
+      "datapoints": [
+        {
+          "date": "2024-01-01",
+          "value": 83.4,
+          "notes": "FRED",
+          "recorded_at": "2026-02-14T10:07:38.489605"
+        },
+        {
+          "date": "2024-04-01",
+          "value": 83.5,
+          "notes": "FRED",
+          "recorded_at": "2026-02-14T10:07:38.490377"
+        },
+        {
+          "date": "2024-07-01",
+          "value": 83.6,
+          "notes": "FRED",
+          "recorded_at": "2026-02-14T10:07:38.491012"
+        },
+        {
+          "date": "2024-10-01",
+          "value": 83.5,
+          "notes": "FRED",
+          "recorded_at": "2026-02-14T10:07:38.491653"
+        },
+        {
+          "date": "2025-01-01",
+          "value": 83.5,
+          "notes": "FRED estimate",
+          "recorded_at": "2026-02-14T10:07:38.492054"
+        }
+      ]
+    },
+    "tech_avg_hours": {
+      "metric_id": "tech_avg_hours",
+      "config": {
+        "name": "Tech Sector Avg Weekly Hours",
+        "category": "labor",
+        "unit": "hours",
+        "source": "BLS",
+        "series_id": "CES6054000002",
+        "update_frequency": "monthly",
+        "baseline": 40,
+        "threshold_warning": 35,
+        "threshold_critical": 32,
+        "description": "Average hours worked in tech"
+      },
+      "datapoints": [
+        {
+          "date": "2024-01-01",
+          "value": 40.1,
+          "notes": "BLS CES",
+          "recorded_at": "2026-02-14T10:07:38.495307"
+        },
+        {
+          "date": "2024-04-01",
+          "value": 40.0,
+          "notes": "BLS CES",
+          "recorded_at": "2026-02-14T10:07:38.495872"
+        },
+        {
+          "date": "2024-07-01",
+          "value": 40.2,
+          "notes": "BLS CES",
+          "recorded_at": "2026-02-14T10:07:38.496260"
+        },
+        {
+          "date": "2024-10-01",
+          "value": 40.1,
+          "notes": "BLS CES",
+          "recorded_at": "2026-02-14T10:07:38.496585"
+        },
+        {
+          "date": "2025-01-01",
+          "value": 40.0,
+          "notes": "BLS estimate",
+          "recorded_at": "2026-02-14T10:07:38.497089"
+        }
+      ]
+    },
+    "waymo_disengagements": {
+      "metric_id": "waymo_disengagements",
+      "config": {
+        "name": "Waymo Miles per Disengagement",
+        "category": "robotics",
+        "unit": "miles",
+        "source": "CA_DMV",
+        "update_frequency": "quarterly",
+        "threshold_warning": 500000,
+        "threshold_critical": 1000000,
+        "description": "Autonomous vehicle reliability"
+      },
+      "datapoints": [
+        {
+          "date": "2022-12-31",
+          "value": 300000,
+          "notes": "CA DMV 2022 report",
+          "recorded_at": "2026-02-14T10:07:38.497397"
+        },
+        {
+          "date": "2023-12-31",
+          "value": 700000,
+          "notes": "CA DMV 2023 report",
+          "recorded_at": "2026-02-14T10:07:38.497861"
+        },
+        {
+          "date": "2024-12-31",
+          "value": 800000,
+          "notes": "Estimated 2024",
+          "recorded_at": "2026-02-14T10:07:38.498256"
+        }
+      ]
+    },
+    "industrial_robot_installs": {
+      "metric_id": "industrial_robot_installs",
+      "config": {
+        "name": "Industrial Robot Installations",
+        "category": "robotics",
+        "unit": "thousands_per_year",
+        "source": "IFR",
+        "update_frequency": "annual",
+        "baseline": 517,
+        "threshold_warning": null,
+        "threshold_critical": null,
+        "description": "Annual robot deployments globally"
+      },
+      "datapoints": [
+        {
+          "date": "2022-12-31",
+          "value": 517,
+          "notes": "IFR 2022",
+          "recorded_at": "2026-02-14T10:07:38.498497"
+        },
+        {
+          "date": "2023-12-31",
+          "value": 553,
+          "notes": "IFR 2023",
+          "recorded_at": "2026-02-14T10:07:38.498904"
+        },
+        {
+          "date": "2024-12-31",
+          "value": 590,
+          "notes": "IFR estimate 2024",
+          "recorded_at": "2026-02-14T10:07:38.499366"
+        }
+      ]
+    },
+    "chip_exports_china": {
+      "metric_id": "chip_exports_china",
+      "config": {
+        "name": "Semiconductor Equipment Exports to China",
+        "category": "geopolitical",
+        "unit": "billions_USD",
+        "source": "SEMI",
+        "update_frequency": "quarterly",
+        "baseline": 5.0,
+        "threshold_warning": 2.0,
+        "threshold_critical": 0.5,
+        "description": "Chipmaking equipment exports",
+        "direction": "lower_worse"
+      },
+      "datapoints": [
+        {
+          "date": "2024-01-01",
+          "value": 4.5,
+          "notes": "Pre-export controls",
+          "recorded_at": "2026-02-14T10:07:38.499676"
+        },
+        {
+          "date": "2024-04-01",
+          "value": 3.2,
+          "notes": "Export controls tightening",
+          "recorded_at": "2026-02-14T10:07:38.500099"
+        },
+        {
+          "date": "2024-07-01",
+          "value": 2.5,
+          "notes": "Export controls enforced",
+          "recorded_at": "2026-02-14T10:07:38.500684"
+        },
+        {
+          "date": "2024-10-01",
+          "value": 2.3,
+          "notes": "SEMI Q4 2024",
+          "recorded_at": "2026-02-14T10:07:38.501085"
+        },
+        {
+          "date": "2025-01-01",
+          "value": 2.0,
+          "notes": "Estimated Q1 2025",
+          "recorded_at": "2026-02-14T10:07:38.501555"
+        }
+      ]
+    },
+    "taiwan_incidents": {
+      "metric_id": "taiwan_incidents",
+      "config": {
+        "name": "Taiwan Strait Incidents (90-day MA)",
+        "category": "geopolitical",
+        "unit": "incidents_per_day",
+        "source": "Taiwan_MoD",
+        "update_frequency": "daily",
+        "baseline": 40,
+        "threshold_warning": 80,
+        "threshold_critical": 100,
+        "description": "Chinese military activity near Taiwan"
+      },
+      "datapoints": [
+        {
+          "date": "2024-01-01",
+          "value": 35,
+          "notes": "Taiwan MoD baseline",
+          "recorded_at": "2026-02-14T10:07:38.501837"
+        },
+        {
+          "date": "2024-04-01",
+          "value": 38,
+          "notes": "Taiwan MoD",
+          "recorded_at": "2026-02-14T10:07:38.502297"
+        },
+        {
+          "date": "2024-07-01",
+          "value": 42,
+          "notes": "Taiwan MoD",
+          "recorded_at": "2026-02-14T10:07:38.502671"
+        },
+        {
+          "date": "2024-10-01",
+          "value": 40,
+          "notes": "Taiwan MoD",
+          "recorded_at": "2026-02-14T10:07:38.503007"
+        },
+        {
+          "date": "2025-01-01",
+          "value": 45,
+          "notes": "Taiwan MoD 90-day MA",
+          "recorded_at": "2026-02-14T10:07:38.503395"
+        }
+      ]
+    },
+    "ai_marketcap_gdp_ratio": {
+      "metric_id": "ai_marketcap_gdp_ratio",
+      "config": {
+        "name": "AI Companies Market Cap / US GDP",
+        "category": "capital",
+        "unit": "percentage",
+        "source": "calculated",
+        "update_frequency": "monthly",
+        "baseline": 31,
+        "threshold_warning": 40,
+        "threshold_critical": 50,
+        "description": "AI company valuations vs economy"
+      },
+      "datapoints": [
+        {
+          "date": "2024-01-01",
+          "value": 25.0,
+          "notes": "NVDA+MSFT+GOOGL+OpenAI+Anthropic",
+          "recorded_at": "2026-02-14T10:07:38.503784"
+        },
+        {
+          "date": "2024-04-01",
+          "value": 28.0,
+          "notes": "Valuations rising",
+          "recorded_at": "2026-02-14T10:07:38.504269"
+        },
+        {
+          "date": "2024-07-01",
+          "value": 29.0,
+          "notes": "Continued growth",
+          "recorded_at": "2026-02-14T10:07:38.504697"
+        },
+        {
+          "date": "2024-10-01",
+          "value": 30.0,
+          "notes": "AI boom continues",
+          "recorded_at": "2026-02-14T10:07:38.505269"
+        },
+        {
+          "date": "2025-01-01",
+          "value": 31.0,
+          "notes": "Current estimate",
+          "recorded_at": "2026-02-14T10:07:38.505710"
+        }
+      ]
+    },
+    "gini_coefficient": {
+      "metric_id": "gini_coefficient",
+      "config": {
+        "name": "US Gini Coefficient",
+        "category": "capital",
+        "unit": "coefficient",
+        "source": "Census",
+        "update_frequency": "annual",
+        "baseline": 0.49,
+        "threshold_warning": 0.52,
+        "threshold_critical": 0.55,
+        "description": "Income inequality measure"
+      },
+      "datapoints": [
+        {
+          "date": "2022-12-31",
+          "value": 0.488,
+          "notes": "Census Bureau",
+          "recorded_at": "2026-02-14T10:07:38.506020"
+        },
+        {
+          "date": "2023-12-31",
+          "value": 0.491,
+          "notes": "Census Bureau",
+          "recorded_at": "2026-02-14T10:07:38.506501"
+        },
+        {
+          "date": "2024-12-31",
+          "value": 0.494,
+          "notes": "Estimated",
+          "recorded_at": "2026-02-14T10:07:38.506845"
+        }
+      ]
+    },
+    "datacenter_electricity_price": {
+      "metric_id": "datacenter_electricity_price",
+      "config": {
+        "name": "Data Center Electricity Price",
+        "category": "resources",
+        "unit": "cents_per_kwh",
+        "source": "EIA",
+        "update_frequency": "monthly",
+        "baseline": 5.0,
+        "threshold_warning": 7.0,
+        "threshold_critical": 10.0,
+        "description": "Industrial electricity rates"
+      },
+      "datapoints": [
+        {
+          "date": "2024-01-01",
+          "value": 4.8,
+          "notes": "EIA industrial rates",
+          "recorded_at": "2026-02-14T10:07:38.507190"
+        },
+        {
+          "date": "2024-04-01",
+          "value": 5.0,
+          "notes": "EIA",
+          "recorded_at": "2026-02-14T10:07:38.507642"
+        },
+        {
+          "date": "2024-07-01",
+          "value": 5.2,
+          "notes": "EIA",
+          "recorded_at": "2026-02-14T10:07:38.508051"
+        },
+        {
+          "date": "2024-10-01",
+          "value": 5.3,
+          "notes": "EIA",
+          "recorded_at": "2026-02-14T10:07:38.508425"
+        },
+        {
+          "date": "2025-01-01",
+          "value": 5.5,
+          "notes": "EIA estimate",
+          "recorded_at": "2026-02-14T10:07:38.508758"
+        }
+      ]
+    }
+  }
+}

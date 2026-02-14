@@ -1,0 +1,68 @@
+=== AI/ECONOMIC TRACKING DASHBOARD ===
+Generated: 2026-02-14T10:07:38.514081
+
+SUMMARY
+  Total Metrics: 15
+  Critical Alerts: 0
+  Warning Alerts: 1
+
+ALERTS
+  [WARNING] Semiconductor Equipment Exports to China: 2.0
+
+CAPABILITY
+  SWE-bench Verified Score:
+    Current: 72.5
+    Trend: increasing
+  GPQA Diamond (PhD-level):
+    Current: 68.0
+    Trend: increasing
+  FrontierMath Score:
+    Current: 17.0
+    Trend: increasing
+  Inference Cost per 1M tokens:
+    Current: 3.0
+    Trend: flat
+  Training Compute (FLOPs):
+    Current: 25.0
+    Trend: increasing
+
+LABOR
+  Software Developer Employment:
+    Current: 1620
+    Trend: flat
+  Labor Force Participation (25-54):
+    Current: 83.5
+    Trend: decreasing
+  Tech Sector Avg Weekly Hours:
+    Current: 40.0
+    Trend: decreasing
+
+ROBOTICS
+  Waymo Miles per Disengagement:
+    Current: 800000
+    Trend: increasing
+  Industrial Robot Installations:
+    Current: 590
+    Trend: increasing
+
+GEOPOLITICAL
+  Semiconductor Equipment Exports to China:
+    Current: 2.0
+    Trend: decreasing
+  Taiwan Strait Incidents (90-day MA):
+    Current: 45
+    Trend: increasing
+
+CAPITAL
+  AI Companies Market Cap / US GDP:
+    Current: 31.0
+    Trend: increasing
+  US Gini Coefficient:
+    Current: 0.494
+    Trend: increasing
+
+RESOURCES
+  Data Center Electricity Price:
+    Current: 5.5
+    Trend: increasing
+

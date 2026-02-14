@@ -1,0 +1,47 @@
+{
+  "metric_id": "software_dev_employment",
+  "config": {
+    "name": "Software Developer Employment",
+    "category": "labor",
+    "unit": "thousands",
+    "source": "BLS",
+    "series_id": "OEUS000000015125200000003",
+    "update_frequency": "monthly",
+    "baseline": 1600,
+    "threshold_warning": -10,
+    "threshold_critical": -20,
+    "description": "Number of employed software developers"
+  },
+  "datapoints": [
+    {
+      "date": "2024-01-01",
+      "value": 1610,
+      "notes": "BLS OEWS",
+      "recorded_at": "2026-02-14T10:07:38.492418"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 1615,
+      "notes": "BLS OEWS",
+      "recorded_at": "2026-02-14T10:07:38.492960"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 1620,
+      "notes": "BLS OEWS",
+      "recorded_at": "2026-02-14T10:07:38.493522"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 1625,
+      "notes": "BLS OEWS",
+      "recorded_at": "2026-02-14T10:07:38.494024"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 1620,
+      "notes": "BLS estimate",
+      "recorded_at": "2026-02-14T10:07:38.494874"
+    }
+  ]
+}

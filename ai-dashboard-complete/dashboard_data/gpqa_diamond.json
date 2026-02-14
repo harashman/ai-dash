@@ -1,0 +1,39 @@
+{
+  "metric_id": "gpqa_diamond",
+  "config": {
+    "name": "GPQA Diamond (PhD-level)",
+    "category": "capability",
+    "unit": "percentage",
+    "source": "model_cards",
+    "update_frequency": "model_release",
+    "threshold_warning": 80,
+    "threshold_critical": 90,
+    "description": "Graduate-level science reasoning"
+  },
+  "datapoints": [
+    {
+      "date": "2024-03-04",
+      "value": 50.4,
+      "notes": "Claude 3 Opus",
+      "recorded_at": "2026-02-14T10:07:38.483052"
+    },
+    {
+      "date": "2024-06-20",
+      "value": 59.4,
+      "notes": "Claude 3.5 Sonnet",
+      "recorded_at": "2026-02-14T10:07:38.483619"
+    },
+    {
+      "date": "2024-10-22",
+      "value": 65.0,
+      "notes": "Claude 3.5 Sonnet updated",
+      "recorded_at": "2026-02-14T10:07:38.484056"
+    },
+    {
+      "date": "2025-01-15",
+      "value": 68.0,
+      "notes": "Estimated current",
+      "recorded_at": "2026-02-14T10:07:38.484631"
+    }
+  ]
+}

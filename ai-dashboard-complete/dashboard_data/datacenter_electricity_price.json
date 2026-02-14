@@ -1,0 +1,46 @@
+{
+  "metric_id": "datacenter_electricity_price",
+  "config": {
+    "name": "Data Center Electricity Price",
+    "category": "resources",
+    "unit": "cents_per_kwh",
+    "source": "EIA",
+    "update_frequency": "monthly",
+    "baseline": 5.0,
+    "threshold_warning": 7.0,
+    "threshold_critical": 10.0,
+    "description": "Industrial electricity rates"
+  },
+  "datapoints": [
+    {
+      "date": "2024-01-01",
+      "value": 4.8,
+      "notes": "EIA industrial rates",
+      "recorded_at": "2026-02-14T10:07:38.507190"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 5.0,
+      "notes": "EIA",
+      "recorded_at": "2026-02-14T10:07:38.507642"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 5.2,
+      "notes": "EIA",
+      "recorded_at": "2026-02-14T10:07:38.508051"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 5.3,
+      "notes": "EIA",
+      "recorded_at": "2026-02-14T10:07:38.508425"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 5.5,
+      "notes": "EIA estimate",
+      "recorded_at": "2026-02-14T10:07:38.508758"
+    }
+  ]
+}

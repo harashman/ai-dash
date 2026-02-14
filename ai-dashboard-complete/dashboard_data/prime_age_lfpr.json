@@ -1,0 +1,47 @@
+{
+  "metric_id": "prime_age_lfpr",
+  "config": {
+    "name": "Labor Force Participation (25-54)",
+    "category": "labor",
+    "unit": "percentage",
+    "source": "FRED",
+    "series_id": "LNS11300060",
+    "update_frequency": "monthly",
+    "baseline": 83.5,
+    "threshold_warning": 81.0,
+    "threshold_critical": 80.0,
+    "description": "Prime-age labor force participation"
+  },
+  "datapoints": [
+    {
+      "date": "2024-01-01",
+      "value": 83.4,
+      "notes": "FRED",
+      "recorded_at": "2026-02-14T10:07:38.489605"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 83.5,
+      "notes": "FRED",
+      "recorded_at": "2026-02-14T10:07:38.490377"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 83.6,
+      "notes": "FRED",
+      "recorded_at": "2026-02-14T10:07:38.491012"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 83.5,
+      "notes": "FRED",
+      "recorded_at": "2026-02-14T10:07:38.491653"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 83.5,
+      "notes": "FRED estimate",
+      "recorded_at": "2026-02-14T10:07:38.492054"
+    }
+  ]
+}

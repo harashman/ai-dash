@@ -1,0 +1,34 @@
+{
+  "metric_id": "industrial_robot_installs",
+  "config": {
+    "name": "Industrial Robot Installations",
+    "category": "robotics",
+    "unit": "thousands_per_year",
+    "source": "IFR",
+    "update_frequency": "annual",
+    "baseline": 517,
+    "threshold_warning": null,
+    "threshold_critical": null,
+    "description": "Annual robot deployments globally"
+  },
+  "datapoints": [
+    {
+      "date": "2022-12-31",
+      "value": 517,
+      "notes": "IFR 2022",
+      "recorded_at": "2026-02-14T10:07:38.498497"
+    },
+    {
+      "date": "2023-12-31",
+      "value": 553,
+      "notes": "IFR 2023",
+      "recorded_at": "2026-02-14T10:07:38.498904"
+    },
+    {
+      "date": "2024-12-31",
+      "value": 590,
+      "notes": "IFR estimate 2024",
+      "recorded_at": "2026-02-14T10:07:38.499366"
+    }
+  ]
+}

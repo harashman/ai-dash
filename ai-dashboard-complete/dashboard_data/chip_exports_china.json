@@ -1,0 +1,47 @@
+{
+  "metric_id": "chip_exports_china",
+  "config": {
+    "name": "Semiconductor Equipment Exports to China",
+    "category": "geopolitical",
+    "unit": "billions_USD",
+    "source": "SEMI",
+    "update_frequency": "quarterly",
+    "baseline": 5.0,
+    "threshold_warning": 2.0,
+    "threshold_critical": 0.5,
+    "description": "Chipmaking equipment exports",
+    "direction": "lower_worse"
+  },
+  "datapoints": [
+    {
+      "date": "2024-01-01",
+      "value": 4.5,
+      "notes": "Pre-export controls",
+      "recorded_at": "2026-02-14T10:07:38.499676"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 3.2,
+      "notes": "Export controls tightening",
+      "recorded_at": "2026-02-14T10:07:38.500099"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 2.5,
+      "notes": "Export controls enforced",
+      "recorded_at": "2026-02-14T10:07:38.500684"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 2.3,
+      "notes": "SEMI Q4 2024",
+      "recorded_at": "2026-02-14T10:07:38.501085"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 2.0,
+      "notes": "Estimated Q1 2025",
+      "recorded_at": "2026-02-14T10:07:38.501555"
+    }
+  ]
+}

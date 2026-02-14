@@ -1,0 +1,33 @@
+{
+  "metric_id": "waymo_disengagements",
+  "config": {
+    "name": "Waymo Miles per Disengagement",
+    "category": "robotics",
+    "unit": "miles",
+    "source": "CA_DMV",
+    "update_frequency": "quarterly",
+    "threshold_warning": 500000,
+    "threshold_critical": 1000000,
+    "description": "Autonomous vehicle reliability"
+  },
+  "datapoints": [
+    {
+      "date": "2022-12-31",
+      "value": 300000,
+      "notes": "CA DMV 2022 report",
+      "recorded_at": "2026-02-14T10:07:38.497397"
+    },
+    {
+      "date": "2023-12-31",
+      "value": 700000,
+      "notes": "CA DMV 2023 report",
+      "recorded_at": "2026-02-14T10:07:38.497861"
+    },
+    {
+      "date": "2024-12-31",
+      "value": 800000,
+      "notes": "Estimated 2024",
+      "recorded_at": "2026-02-14T10:07:38.498256"
+    }
+  ]
+}

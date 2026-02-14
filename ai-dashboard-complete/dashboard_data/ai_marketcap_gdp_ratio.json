@@ -1,0 +1,46 @@
+{
+  "metric_id": "ai_marketcap_gdp_ratio",
+  "config": {
+    "name": "AI Companies Market Cap / US GDP",
+    "category": "capital",
+    "unit": "percentage",
+    "source": "calculated",
+    "update_frequency": "monthly",
+    "baseline": 31,
+    "threshold_warning": 40,
+    "threshold_critical": 50,
+    "description": "AI company valuations vs economy"
+  },
+  "datapoints": [
+    {
+      "date": "2024-01-01",
+      "value": 25.0,
+      "notes": "NVDA+MSFT+GOOGL+OpenAI+Anthropic",
+      "recorded_at": "2026-02-14T10:07:38.503784"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 28.0,
+      "notes": "Valuations rising",
+      "recorded_at": "2026-02-14T10:07:38.504269"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 29.0,
+      "notes": "Continued growth",
+      "recorded_at": "2026-02-14T10:07:38.504697"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 30.0,
+      "notes": "AI boom continues",
+      "recorded_at": "2026-02-14T10:07:38.505269"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 31.0,
+      "notes": "Current estimate",
+      "recorded_at": "2026-02-14T10:07:38.505710"
+    }
+  ]
+}

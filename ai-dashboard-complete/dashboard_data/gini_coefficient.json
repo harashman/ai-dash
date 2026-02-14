@@ -1,0 +1,34 @@
+{
+  "metric_id": "gini_coefficient",
+  "config": {
+    "name": "US Gini Coefficient",
+    "category": "capital",
+    "unit": "coefficient",
+    "source": "Census",
+    "update_frequency": "annual",
+    "baseline": 0.49,
+    "threshold_warning": 0.52,
+    "threshold_critical": 0.55,
+    "description": "Income inequality measure"
+  },
+  "datapoints": [
+    {
+      "date": "2022-12-31",
+      "value": 0.488,
+      "notes": "Census Bureau",
+      "recorded_at": "2026-02-14T10:07:38.506020"
+    },
+    {
+      "date": "2023-12-31",
+      "value": 0.491,
+      "notes": "Census Bureau",
+      "recorded_at": "2026-02-14T10:07:38.506501"
+    },
+    {
+      "date": "2024-12-31",
+      "value": 0.494,
+      "notes": "Estimated",
+      "recorded_at": "2026-02-14T10:07:38.506845"
+    }
+  ]
+}

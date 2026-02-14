@@ -1,0 +1,39 @@
+{
+  "metric_id": "training_compute",
+  "config": {
+    "name": "Training Compute (FLOPs)",
+    "category": "capability",
+    "unit": "log10_flops",
+    "source": "epoch.ai",
+    "update_frequency": "model_release",
+    "threshold_warning": null,
+    "threshold_critical": null,
+    "description": "Compute used to train frontier models"
+  },
+  "datapoints": [
+    {
+      "date": "2023-03-14",
+      "value": 24.0,
+      "notes": "GPT-4 (estimated)",
+      "recorded_at": "2026-02-14T10:07:38.487805"
+    },
+    {
+      "date": "2024-03-04",
+      "value": 24.5,
+      "notes": "Claude 3 Opus",
+      "recorded_at": "2026-02-14T10:07:38.488349"
+    },
+    {
+      "date": "2024-06-20",
+      "value": 24.7,
+      "notes": "Claude 3.5 Sonnet (est)",
+      "recorded_at": "2026-02-14T10:07:38.488799"
+    },
+    {
+      "date": "2025-01-15",
+      "value": 25.0,
+      "notes": "Frontier models (est)",
+      "recorded_at": "2026-02-14T10:07:38.489263"
+    }
+  ]
+}

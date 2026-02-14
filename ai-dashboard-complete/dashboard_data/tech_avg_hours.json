@@ -1,0 +1,47 @@
+{
+  "metric_id": "tech_avg_hours",
+  "config": {
+    "name": "Tech Sector Avg Weekly Hours",
+    "category": "labor",
+    "unit": "hours",
+    "source": "BLS",
+    "series_id": "CES6054000002",
+    "update_frequency": "monthly",
+    "baseline": 40,
+    "threshold_warning": 35,
+    "threshold_critical": 32,
+    "description": "Average hours worked in tech"
+  },
+  "datapoints": [
+    {
+      "date": "2024-01-01",
+      "value": 40.1,
+      "notes": "BLS CES",
+      "recorded_at": "2026-02-14T10:07:38.495307"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 40.0,
+      "notes": "BLS CES",
+      "recorded_at": "2026-02-14T10:07:38.495872"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 40.2,
+      "notes": "BLS CES",
+      "recorded_at": "2026-02-14T10:07:38.496260"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 40.1,
+      "notes": "BLS CES",
+      "recorded_at": "2026-02-14T10:07:38.496585"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 40.0,
+      "notes": "BLS estimate",
+      "recorded_at": "2026-02-14T10:07:38.497089"
+    }
+  ]
+}

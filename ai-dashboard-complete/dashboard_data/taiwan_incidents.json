@@ -1,0 +1,46 @@
+{
+  "metric_id": "taiwan_incidents",
+  "config": {
+    "name": "Taiwan Strait Incidents (90-day MA)",
+    "category": "geopolitical",
+    "unit": "incidents_per_day",
+    "source": "Taiwan_MoD",
+    "update_frequency": "daily",
+    "baseline": 40,
+    "threshold_warning": 80,
+    "threshold_critical": 100,
+    "description": "Chinese military activity near Taiwan"
+  },
+  "datapoints": [
+    {
+      "date": "2024-01-01",
+      "value": 35,
+      "notes": "Taiwan MoD baseline",
+      "recorded_at": "2026-02-14T10:07:38.501837"
+    },
+    {
+      "date": "2024-04-01",
+      "value": 38,
+      "notes": "Taiwan MoD",
+      "recorded_at": "2026-02-14T10:07:38.502297"
+    },
+    {
+      "date": "2024-07-01",
+      "value": 42,
+      "notes": "Taiwan MoD",
+      "recorded_at": "2026-02-14T10:07:38.502671"
+    },
+    {
+      "date": "2024-10-01",
+      "value": 40,
+      "notes": "Taiwan MoD",
+      "recorded_at": "2026-02-14T10:07:38.503007"
+    },
+    {
+      "date": "2025-01-01",
+      "value": 45,
+      "notes": "Taiwan MoD 90-day MA",
+      "recorded_at": "2026-02-14T10:07:38.503395"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "metric_id": "swe_bench",
+  "config": {
+    "name": "SWE-bench Verified Score",
+    "category": "capability",
+    "unit": "percentage",
+    "source": "swebench.com",
+    "update_frequency": "model_release",
+    "threshold_warning": 90,
+    "threshold_critical": 95,
+    "description": "Ability to solve real GitHub issues"
+  },
+  "datapoints": [
+    {
+      "date": "2024-03-04",
+      "value": 49.0,
+      "notes": "Claude 3 Opus launch",
+      "recorded_at": "2026-02-14T10:07:38.478670"
+    },
+    {
+      "date": "2024-06-20",
+      "value": 64.0,
+      "notes": "Claude 3.5 Sonnet",
+      "recorded_at": "2026-02-14T10:07:38.480562"
+    },
+    {
+      "date": "2024-10-22",
+      "value": 49.0,
+      "notes": "Claude 3.5 Sonnet updated",
+      "recorded_at": "2026-02-14T10:07:38.481678"
+    },
+    {
+      "date": "2025-01-15",
+      "value": 72.5,
+      "notes": "Claude 3.7 Sonnet estimated",
+      "recorded_at": "2026-02-14T10:07:38.482594"
+    }
+  ]
+}
